@@ -33,28 +33,37 @@ Multiple runs Scene 1 until you complete all screenshots, Press the shortcut key
 ## Scene 7 : Settings
 
 1. AutoStart
+
 Set whether the application starts automatically
 
 2. Language
+
 Set Program Interface Language
 
 3. Copy image
+
 Whether to copy a screenshot bitmap to the clipboard when the screenshot is completed
 
 4. Copy file
+
 Whether to copy a screenshot file to the clipboard when the screenshot is completed
 
 5. Copy color
+
 Enable screenshot copy color mode
 
 6. Draw mouse pointer
+
 Draw mouse pointer when screenshot
 
 7. new screenshot hotkey
+
 set a hotkey to new screenshot
 
 8. show screenshots hotkey
+
 set a hotkey to show screenshots window
 
 9. reset button
+
 reset all settings to default
