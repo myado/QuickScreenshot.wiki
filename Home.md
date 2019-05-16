@@ -56,5 +56,5 @@ set a hotkey to new screenshot
 8. show screenshots hotkey
 set a hotkey to show screenshots window
 
-9 reset button
+9. reset button
 reset all settings to default
