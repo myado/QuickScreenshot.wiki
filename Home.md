@@ -38,7 +38,7 @@ Set whether the application starts automatically
 2. Language
 Set Program Interface Language
 
-3.Copy image
+3. Copy image
 Whether to copy a screenshot bitmap to the clipboard when the screenshot is completed
 
 4. Copy file
