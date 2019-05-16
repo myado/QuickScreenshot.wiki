@@ -67,3 +67,6 @@ set a hotkey to show screenshots window
 9. reset button
 
 reset all settings to default
+
+# Screenshots
+
