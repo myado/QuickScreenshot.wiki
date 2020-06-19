@@ -1,7 +1,15 @@
-### 1.0.6
-* init
+## 1.0.8 
 
-### 1.0.7
+* fix hover on button cause crash
+* add draw arrow and text on edit screenshot
+
+## 1.0.7
 * fix change windows dpi cause drawing not correct
 * localize tray menu
+
+## 1.0.6
+* init version
+
+
+
       
