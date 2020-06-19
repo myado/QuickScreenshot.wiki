@@ -78,7 +78,7 @@ reset all settings to default
 
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Edit.png)
 
-#Update history
-##1.0.8 
+# Update history
+## 1.0.8 
 fix hover on button cause crash
 add draw arrow and text on edit screenshot
