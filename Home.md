@@ -12,7 +12,7 @@ Press the screenshot shortcut key(Shift+Win+Z) entry window selection, move the 
 Press the screenshot shortcut key(Shift+Win+Z) entry window selection, press left mouse button, drag the mouse to determine the location and size of the selection. At this point, you will enter the manual adjustment area and drag the grip to adjust the size and position. also Double-click the left mouse button to complete screenshot.
 
 ## Scene 3 : Edit screenshot
-When you enter the manual adjustment selection size mode in screenshot window,the toolbar appears in the lower right corner of the box，click the button on the toolbar to draw graffiti in the selection area, now simple support draw rectangle, draw ellipse, fountain pen, highlight pen, eraser, clear and complete button.
+When you enter the manual adjustment selection size mode in screenshot window,the toolbar appears in the lower right corner of the box，click the button on the toolbar to draw graffiti in the selection area, now simple support draw rectangle, draw ellipse, draw arrow,fountain pen, highlight pen, draw text, eraser, clear and complete button.
 If you've finished screenshots, you can open the application tray, right-click the edit menu, and edit the last screenshot.
 Or press the shortcut key(Shift+Alt+C) to open the screenshot list window, select the screenshot file to edit, click the Edit button in the toolbar, you can also edit screenshots.
 
@@ -77,3 +77,8 @@ reset all settings to default
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Settings.png)
 
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Edit.png)
+
+#Update history
+##1.0.8 
+fix hover on button cause crash
+add draw arrow and text on edit screenshot
