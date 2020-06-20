@@ -74,6 +74,6 @@ reset all settings to default
 
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Screenshots.png?raw=true)
 
-[[https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Settings.png|alt=octocat]]
+![[https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Settings.png|alt=octocat]]
 
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Edit.png?raw=true)
