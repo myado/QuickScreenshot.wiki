@@ -1,3 +1,8 @@
+## 1.0.9 
+
+* screenshot edit menu optimize speed
+* 4 boundaries can resize
+
 ## 1.0.8 
 
 * fix hover on button cause crash
