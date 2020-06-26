@@ -79,4 +79,4 @@ reset all settings to default
 ![Screenshot 01](https://github.com/myado/QuickScreenshot/blob/master/QuickScreenshotProject/Screenshots/en-US/Edit.png)
 
 
-# If you find problems in use, please tell me how it appears through the issues menu above, and I will fix these problems, thank you!
+# _If you find problems and suggestions in use, please tell me how it appears through the issues menu above, and I will fix these problems, thank you!_
