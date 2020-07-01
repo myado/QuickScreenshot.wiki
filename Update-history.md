@@ -2,6 +2,7 @@
 
 * fix resizer indicator not fully show when resizer width is too small
 * support press key （left up right down) to move the resizer
+* change to click board to place a text box replace of drag to place
 
 ## 1.0.9 
 
