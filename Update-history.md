@@ -3,6 +3,7 @@
 * fix resizer indicator not fully show when resizer width is too small
 * support press key （left up right down) to move the resizer
 * textbox support press return key to line break
+* support press esc key to close edit window
 
 ## 1.0.9 
 
