@@ -1,7 +1,7 @@
 ## 1.1.0 
 
-* fix sizer indicator not fully show when sizer width is too small
-* support press key （left up right down) to move the sizer
+* fix resizer indicator not fully show when resizer width is too small
+* support press key （left up right down) to move the resizer
 
 ## 1.0.9 
 
