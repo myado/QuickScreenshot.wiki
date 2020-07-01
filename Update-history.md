@@ -1,3 +1,8 @@
+## 1.1.0 
+
+* fix sizer indicator not fully show when sizer width is too small
+* support press key （left up right down) to move the sizer
+
 ## 1.0.9 
 
 * screenshot edit menu optimize speed
