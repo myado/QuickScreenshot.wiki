@@ -1,3 +1,7 @@
+## 1.1.1 
+
+* add file windows context menu then right button down on file, can edit by other edit from here
+
 ## 1.1.0 
 
 * fix resizer indicator not fully show when resizer width is too small
