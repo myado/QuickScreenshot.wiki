@@ -1,6 +1,6 @@
 ## 1.1.1 
 
-* add file windows context menu then right button down on file, can edit by other edit from here
+* add file windows context menu then right button down on file, can edit by other editor from here
 
 ## 1.1.0 
 
