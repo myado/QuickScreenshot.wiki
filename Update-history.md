@@ -1,6 +1,7 @@
 ## 1.1.1 
 
 * add file windows context menu then right button down on file, can edit by other editor from here
+* fix resizer move to border may be crash
 
 ## 1.1.0 
 
