@@ -1,3 +1,7 @@
+## 1.1.2 
+
+* multiple monitors screenshot support, you can screenshot on any of one monitor
+
 ## 1.1.1 
 
 * add file windows context menu then right button down on file, can edit by other editor from here
