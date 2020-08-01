@@ -2,6 +2,7 @@
 
 * multiple monitors screenshot support, you can screenshot on any of one monitor
 * filter out some invisible system windows
+* add directx screenshot switch
 
 ## 1.1.1 
 
