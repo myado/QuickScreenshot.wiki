@@ -1,3 +1,8 @@
+## 1.1.3 
+
+* fix click complete button cause copy color
+* add copy image path on toolbar in main window 
+
 ## 1.1.2 
 
 * multiple monitors screenshot support, you can screenshot on any of one monitor
