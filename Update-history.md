@@ -1,3 +1,10 @@
+## 1.1.4 
+
+* fix sometimes selection auto move
+* fix sometimes mouse position not correct when drag
+* add undo button on paint bar
+* add delete screenshot shortcut key
+
 ## 1.1.3 
 
 * fix click complete button cause copy color
