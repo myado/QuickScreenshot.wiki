@@ -1,7 +1,7 @@
 ## 1.1.5
 
 * paint bar selection effect is more obvious
-* add padding in edit window
+* add padding in edit window for easy to resize selection
 
 ## 1.1.4 
 
