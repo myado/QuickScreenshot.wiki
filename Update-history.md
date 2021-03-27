@@ -3,6 +3,7 @@
 * paint bar selection effect is more obvious
 * add padding in edit window for easy to resize selection
 * fix drag sometimes cause complete screenshot when trigger double click
+* fix the box show in screenshot when drawing text then double click to complete screenshot
 
 ## 1.1.4 
 
