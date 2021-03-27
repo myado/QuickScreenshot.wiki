@@ -1,3 +1,8 @@
+## 1.1.5
+
+* paint bar selection effect is more obvious
+* add padding in edit window
+
 ## 1.1.4 
 
 * fix sometimes selection auto move
