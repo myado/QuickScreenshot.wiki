@@ -1,6 +1,6 @@
 ## 1.1.6
 
-* fix cant auto startup on windows startup
+* fix cant auto startup after windows startup
 * add Control + Z shortcut key for Undo button
 
 ## 1.1.5
