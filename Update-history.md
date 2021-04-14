@@ -1,3 +1,8 @@
+## 1.1.6
+
+* fix cant startup on windows startup
+* add Control + Z shortcut key for Undo button
+
 ## 1.1.5
 
 * paint bar selection effect is more obvious
