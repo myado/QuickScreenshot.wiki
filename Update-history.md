@@ -1,3 +1,9 @@
+## 1.1.7
+
+* fix direction shortcut not work at all
+* fix window maximize issue
+* improve copy compatibility
+
 ## 1.1.6
 
 * fix cant auto startup after windows startup
