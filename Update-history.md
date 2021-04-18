@@ -3,6 +3,7 @@
 * fix direction shortcut not work at all
 * fix window maximize issue
 * improve copy compatibility
+* fix pick color box initial position not correct
 
 ## 1.1.6
 
