@@ -14,7 +14,7 @@ Press the screenshot shortcut key(Shift+Win+Z) entry window selection, press lef
 ## Scene 3 : Edit screenshot
 When you enter the manual adjustment selection size mode in screenshot window,the toolbar appears in the lower right corner of the box，click the button on the toolbar to draw graffiti in the selection area, now simple support draw rectangle, draw ellipse, draw arrow,fountain pen, highlight pen, draw text, eraser, clear and complete button.
 If you've finished screenshots, you can open the application tray, right-click the edit menu, and edit the last screenshot.
-Or press the shortcut key(Shift+Alt+C) to open the screenshot list window, select the screenshot file to edit, click the Edit button in the toolbar, you can also edit screenshots.
+Or press the shortcut key(Shift+Win+X) to open the screenshot list window, select the screenshot file to edit, click the Edit button in the toolbar, you can also edit screenshots.
 
 ## Scene 4 : Capture screen color
 
@@ -65,6 +65,19 @@ set a hotkey to show screenshots window
 9. reset button
 
 reset all settings to default
+
+# Shortcut Key
+
+Control + S : Complete Screenshot
+Control + Z : Undo Draw
+ESC         : Cancel Screenshot
+Control + X : Cut selected screenshot in list
+Control + C : Copy selected screenshot in list
+Control + V : Paste screenshot to list
+Shift + Win + Z:Start Screenshot  (Can Change in Settings)
+Shift + Win + X:Show Screenshot List (Can Change in Settings)
+Left button Double Click : Complete Screenshot (Can Disable in Settings)
+Right button Click : Complete Screenshot (Can Disable in Settings)
 
 # Screenshots
 
