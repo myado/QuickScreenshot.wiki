@@ -69,14 +69,23 @@ reset all settings to default
 # Shortcut Key
 
 Control + S : Complete Screenshot
+
 Control + Z : Undo Draw
+
 ESC         : Cancel Screenshot
+
 Control + X : Cut selected screenshot in list
+
 Control + C : Copy selected screenshot in list
+
 Control + V : Paste screenshot to list
+
 Shift + Win + Z:Start Screenshot  (Can Change in Settings)
+
 Shift + Win + X:Show Screenshot List (Can Change in Settings)
+
 Left button Double Click : Complete Screenshot (Can Disable in Settings)
+
 Right button Click : Complete Screenshot (Can Disable in Settings)
 
 # Screenshots
