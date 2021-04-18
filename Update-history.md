@@ -4,6 +4,7 @@
 * fix window maximize issue
 * improve copy compatibility
 * fix pick color box initial position not correct
+* add control + s shortcut key to complete screenshot
 
 ## 1.1.6
 
