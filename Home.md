@@ -82,9 +82,9 @@ Control + V : Paste screenshot to list
 
 Arrow Left Up Right Down ：Move Selection
 
-Shift + Win + Z:Start Screenshot  (Can Change in Settings)
+Shift + Win + Z : Start Screenshot  (Can Change in Settings)
 
-Shift + Win + X:Show Screenshot List (Can Change in Settings)
+Shift + Win + X : Show Screenshot List (Can Change in Settings)
 
 Left button Double Click : Complete Screenshot (Can Disable in Settings)
 
