@@ -70,7 +70,7 @@ reset all settings to default
 
 Control + S : Complete Screenshot
 
-Control + Z : Undo Draw
+Control + Z : Undo Doodle
 
 ESC         : Cancel Screenshot
 
