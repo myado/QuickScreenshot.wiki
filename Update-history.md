@@ -1,3 +1,8 @@
+## 1.1.8
+
+* fix exit app may crash
+* add fixed on top button to fixed screenshot on screen
+
 ## 1.1.7
 
 * fix direction shortcut not work at all
