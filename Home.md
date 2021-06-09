@@ -28,7 +28,11 @@ Press the shortcut key(Shift+Win+X) to open the screenshot list window, press sh
 
 Multiple runs Scene 1 until you complete all screenshots, Press the shortcut key(Shift+Win+X) to open the screenshot list window, all temporary screenshot file will show in list, you can press Ctrl or Shift or drag white space to  Select screenshots that need to be copied, press Ctrl+C to copy or press Ctrl+X to cut the file,you can olso do this by click copy or cut button in toolbar, will copy the file to clipboard, you can paste in other application.
 
-## Scene 7 : Settings
+## Scene 7 : Fixed screenshot on screen
+
+You can fix the screenshot on the screen after complete screenshot.
+
+## Scene 8 : Settings
 
 1. AutoStart
 
