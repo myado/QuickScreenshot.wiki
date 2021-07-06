@@ -1,3 +1,7 @@
+## 1.1.9
+
+* modify fixed screenshot window style
+
 ## 1.1.8
 
 * fix exit app may crash
