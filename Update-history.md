@@ -1,3 +1,9 @@
+## 1.2.0
+
+* fix systray not remove icon when exit
+* fix app cant auto startup when windows startup in win11
+* textbox add drag move function in paint broad when edit screenshot
+
 ## 1.1.9
 
 * modify fixed screenshot window style
