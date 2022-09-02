@@ -1,3 +1,8 @@
+## 1.2.1
+
+* fix image position not in correct position when windows scale or dpi not in default settings
+* improve image display quality when windows scale or dpi not in default settings
+
 ## 1.2.0
 
 * fix systray not remove icon when exit
