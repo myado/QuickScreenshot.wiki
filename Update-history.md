@@ -1,3 +1,10 @@
+## 1.2.2
+
+* fix mask layer not in correct place in frist capture
+* reduce memory consumption
+* Increase list loading speed
+* adjust window style
+
 ## 1.2.1
 
 * fix image position not in correct position when windows scale or dpi not in default settings
