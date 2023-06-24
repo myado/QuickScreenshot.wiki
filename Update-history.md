@@ -1,3 +1,8 @@
+## 1.2.3
+
+* fix copy color error when other application using clipboard
+* fix jpeg image cause screenshot color changed
+
 ## 1.2.2
 
 * fix mask layer not in correct place in frist capture
