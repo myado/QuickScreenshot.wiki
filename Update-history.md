@@ -1,3 +1,56 @@
+# QuickScreenshot 2.0.0 Release Notes
+
+> Release date: 2026-08-21 ｜ Previous baseline: 1.x (AssemblyVersion 1.2.3.0)
+
+## 1. Comparison with the 1.x Release
+
+| Capability | 1.x | 2.0.0 |
+|------------|-----|-------|
+| Capture modes | Region / Full screen / Window | **New: Scrolling capture (whole long page or document in one shot)** |
+| Screen recording | Not supported | **New: FFmpeg-based recording to MP4, plus GIF recording** |
+| High-DPI accuracy | Coordinate shift at save stage, DrawImage black screen | **Rebuilt coordinate system, pixel-level alignment** |
+| Annotation tools | Rectangle / Ellipse / Arrow / Pen / Highlighter / Mosaic / Text / Eraser / Watermark | Carried over and refined |
+| OCR text recognition | Supported | Carried over |
+| Pin window / Color picker | Supported | Carried over (color picker now supports HSL) |
+| Staging & image list | Supported | Carried over |
+
+## 2. Key Features of 2.0.0
+
+### 1. Scrolling Capture (New)
+Capture long web pages, long chat histories, and long documents in a single shot — no more stitching segments together.
+
+### 2. Screen Recording (New)
+- FFmpeg-based desktop recording outputting **MP4** video files, with recorded mp4s browsable directly in the list.
+- **GIF** recording support (`GifRecorder` / `GifEncoder`) for quick short-clip sharing.
+
+### 3. High-DPI Coordinate System Rebuild (Major Improvement)
+- Unified three coordinate spaces (physical pixels / screen display / stroke logical size); bidirectional conversion based on `DpiScale` (M11) is encapsulated in `GeometryHelper` (`ScreenToDip` / `DipToScreen` for Point / Size / Rect / Double).
+- Fixed the coordinate shift at the save stage (`GetClipedImage`); when `ImageScale ≠ ViewScale` in the edit window, the captured region aligns exactly with the view.
+- Fixed the `DrawImage` black-screen issue (the `Bitmap` DPI metadata did not match WPF's default 96 DPI; resolved with `SetResolution(96, 96)`).
+- Standardized `ScreenshotControl` child controls (`HollowingOutMask / QuickResizer / PaintBoard / PaintBar / Magnifier`) to all bind `ImagePixelWidth`, with `img` set to `Stretch=None` and top-left aligned.
+
+### 4. Annotation & Editing (Carried Over and Refined)
+Rectangle, ellipse, arrow (style selectable), pen, highlighter (freehand / rectangle), mosaic (block pixelation / Gaussian blur, region / freehand, rectangle / ellipse), text, eraser, watermark (text / image).
+
+### 5. OCR Text Recognition (Carried Over)
+Built-in OCR recognizes text in screenshots and stages it for direct editing of the result.
+
+### 6. Pin Window & Color Picker (Carried Over)
+The always-on-top "pin window" supports dragging, scrolling content, and a right-click menu; the color picker copies in HEX / RGB / **HSL** formats.
+
+## 3. Other Improvements
+
+- **Camera recording (CameraRecord)**: the binding flow replaces poll-retry with `TaskCompletionSource`; fixed UI lag caused by `CameraRecordViewModel.Refresh()` blocking the main thread.
+- **Developer experience**: `ScreenshotWindow` gains a `dev` parameter so debug mode no longer forcibly steals focus.
+- **Runtime**: now targeting .NET 10 / Windows App SDK.
+
+## 4. Upgrade Notes
+2.0.0 is a major release. On both single-screen and high-DPI (150% / 200%) multi-screen setups, please verify first:
+1. The output quality of scrolling capture and screen recording;
+2. Screenshot save accuracy and brush coordinate consistency.
+
+------------------------------------------------------------------------------------------------------------------------------
+
 ## 1.2.3
 
 * fix copy color error when other application using clipboard
